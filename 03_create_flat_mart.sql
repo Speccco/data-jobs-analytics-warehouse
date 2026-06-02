@@ -1,7 +1,7 @@
 -- 3: Mart - Create flat mart table
 DROP SCHEMA IF EXISTS flat_mart CASCADE;
 CREATE SCHEMA flat_mart;
-SELECT "=== Loading Flat Mart ===" AS info;
+SELECT '=== Loading Flat Mart ===' AS info;
 CREATE OR REPLACE TABLE flat_mart.job_postings AS
 SELECT jpf.job_id,
     jpf.job_title_short,
